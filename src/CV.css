@@ -336,7 +336,13 @@
   .cv-timeline { gap: 0.9rem; }
   .cv-item { break-inside: auto; }
   .cv-bullets li, .cv-item-meta, .cv-tech { break-inside: avoid; }
-  .cv-item-body p { break-after: avoid; margin-bottom: 0.3rem; }
+  .cv-item-body p { margin-bottom: 0.3rem; }
+  .cv-timeline, .cv-item, .cv-item-body, .cv-bullets { display: block; }
+  .cv-item { margin-bottom: 0.8rem; }
+  .cv-item-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; break-after: avoid; }
+  .cv-item-org { order: -1; }
+  .cv-item-period { margin-left: auto; order: 5; }
+  .cv-cert-list { grid-template-columns: repeat(3, auto); justify-content: start; gap: 0.5rem 1.5rem; }
   .cv-bullets { margin: 0.3rem 0; gap: 0.15rem; }
   .cv-summary { max-width: none; }
   .cv-skill-tags, .cv-cert { font-size: 0.78rem; line-height: 1.4; }

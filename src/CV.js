@@ -197,7 +197,7 @@ function CV() {
                         </div>
                         <div className="cv-cert">
                             <span className="cv-cert-badge">DAML</span>
-                            Fundamentals — Digital Asset Modeling Language (distributed ledger smart contracts)
+                            Daml Fundamentals
                         </div>
                     </div>
                 </section>
