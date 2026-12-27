@@ -40,7 +40,7 @@ const content = {
         type: 'My day job, company name withheld',
         desc: "I'm the AI lead at a financial services firm. I decide what we build, build it, guide the people working on it and train the team to use it. I can't name the company for privacy reasons, but I can tell you about the work.",
         points: [
-          ['Statements to books', 'AI workflows read financial statements and activity files, code the monthly transactions and get them ready for Sage Intacct. Math checks and a human review catch mistakes. In daily use.'],
+          ['Statements to books', 'Every month, AI workflows read the statements and activity files for about 1,100 bank, credit card and investment accounts, code the transactions and get them ready for Sage Intacct. Math checks and a human review catch mistakes.'],
           ['Check details', "Small tools pull check information from bank websites when it isn't printed on the statement, which saves hours of looking it up."],
           ['In progress', 'A knowledge base for each client, built from their own documents, and an Amazon Bedrock chatbot that will answer questions from it for clients and staff.'],
         ],
@@ -118,7 +118,7 @@ const content = {
         type: "Mon poste actuel, nom de l'entreprise non divulgué",
         desc: "Je suis responsable IA dans une société de services financiers. Je décide de ce que nous construisons, je le développe, j'accompagne les personnes qui y travaillent et je forme l'équipe. Je ne peux pas nommer l'entreprise pour des raisons de confidentialité, mais je peux parler du travail.",
         points: [
-          ['Des relevés à la comptabilité', "Des workflows IA lisent les relevés financiers et les fichiers d'activité, codent les transactions du mois et les préparent pour Sage Intacct. Des contrôles de calcul et une relecture humaine repèrent les erreurs. Utilisé chaque jour."],
+          ['Des relevés à la comptabilité', "Chaque mois, des workflows IA lisent les relevés et les fichiers d'activité d'environ 1 100 comptes bancaires, cartes de crédit et comptes d'investissement, codent les transactions et les préparent pour Sage Intacct. Des contrôles de calcul et une relecture humaine repèrent les erreurs."],
           ['Informations de chèques', "De petits outils récupèrent les informations de chèques sur les sites des banques quand elles ne figurent pas sur le relevé, ce qui épargne des heures de recherche."],
           ['En cours', "Une base de connaissances par client, construite à partir de ses propres documents, et un chatbot Amazon Bedrock qui répondra aux questions des clients et de l'équipe."],
         ],
