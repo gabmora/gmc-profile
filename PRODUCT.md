@@ -12,7 +12,7 @@ First person, direct, plain. "I built", never "the studio delivered".
 
 ## Rules
 - Only claim what is built and in use. Label anything unfinished "In progress".
-- Never name her current employer or describe that work. It is under NDA.
+- Never name her current employer. Role, industry and projects are fine. Leave out client and bank names.
 - Capgemini's clients (BNY Mellon, Vanguard) are not her clients. Say "as part of client teams".
 - Label screenshots as demo data.
 - No "open to work" or "accepting projects" language.

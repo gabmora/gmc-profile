@@ -43,7 +43,7 @@ function CV() {
                 <section className="cv-section">
                     <h2 className="cv-section-title">Summary</h2>
                     <p className="cv-summary">
-                        Full-stack engineer who builds the systems small businesses run on, and leads AI work full-time. I have designed, shipped and maintained production software for manufacturing, field service and retail, after starting in enterprise consulting at Capgemini.
+                        Full-stack engineer who builds the systems small businesses run on, and leads AI full-time at a financial services firm. I have designed, shipped and maintained production software for manufacturing, field service and retail, after starting in enterprise consulting at Capgemini.
                     </p>
                 </section>
 
@@ -65,7 +65,7 @@ function CV() {
                         </div>
                         <div className="cv-skill-group">
                             <div className="cv-skill-label">Integrations</div>
-                            <div className="cv-skill-tags">OpenAI · VAPI Voice AI · Stripe · Clover · Shopify · Resend</div>
+                            <div className="cv-skill-tags">OpenAI · Amazon Bedrock · VAPI Voice AI · Sage Intacct · Stripe · Clover · Shopify</div>
                         </div>
                     </div>
                 </section>
@@ -78,12 +78,18 @@ function CV() {
                         <div className="cv-item">
                             <div className="cv-item-meta">
                                 <div className="cv-item-period">2026 — Present</div>
-                                <div className="cv-item-org">Private company</div>
+                                <div className="cv-item-org">Financial services firm</div>
                                 <div className="cv-item-role">AI Lead</div>
-                                <div className="cv-item-location">Full-time</div>
+                                <div className="cv-item-location">Name withheld for privacy</div>
                             </div>
                             <div className="cv-item-body">
-                                <p>Leading AI work. Details are under NDA.</p>
+                                <p>Lead AI for the firm: set direction, build the systems, guide the people working on them and train staff.</p>
+                                <ul className="cv-bullets">
+                                    <li><strong>Transaction coding</strong>: AI workflows that read financial statements and activity files and code monthly transactions for Sage Intacct, with math checks and human review; in daily use</li>
+                                    <li><strong>Check data</strong>: tools that pull check details from bank websites when statements leave them out, saving hours of manual lookup</li>
+                                    <li><strong>In progress</strong>: per-client knowledge bases built from their documents, feeding an Amazon Bedrock chatbot for clients and staff</li>
+                                </ul>
+                                <div className="cv-tech">Python · OpenAI · Amazon Bedrock · React · Sage Intacct</div>
                             </div>
                         </div>
 

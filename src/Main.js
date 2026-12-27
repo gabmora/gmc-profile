@@ -184,6 +184,9 @@ function Main() {
                   <a className="demo-button secondary" href="https://knehvac.com" target="_blank" rel="noopener noreferrer"><FaExternalLinkAlt /> {t.projects.hvac.site}</a>
                 </div>
               </article>
+              <article className="project-block">
+                <ProjectText project={t.projects.ai} />
+              </article>
             </div>
           </div>
         </section>
