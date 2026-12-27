@@ -65,7 +65,7 @@ const content = {
     backgroundTitle: 'Background',
     background: [
       ['2026 — Present', 'AI lead', 'Financial services firm, name withheld', 'AI workflows for financial documents, transaction coding and client knowledge.'],
-      ['2024 — Present', 'Independent engineer', 'DiNi Wigs, KNE HVAC', 'Design, build and run the systems above.'],
+      ['2024 — Present', 'Independent engineer', 'DiNi Wigs, KNE HVAC', 'Design, build and run DiNiTracker and the KNE HVAC platform.'],
       ['2024', 'Data engineer, contract', 'OscarSoles', 'Connected GOAT, Shopify and Poizon into one inventory pipeline.'],
       ['2022 — 2024', 'Technology analyst', 'Capgemini', 'Cloud infrastructure for BNY Mellon and data pipelines and reporting for Vanguard, as part of client teams.'],
     ],
@@ -144,7 +144,7 @@ const content = {
     backgroundTitle: 'Parcours',
     background: [
       ["2026 — Aujourd'hui", 'Responsable IA', 'Société de services financiers, nom non divulgué', 'Workflows IA pour les documents financiers, le codage des transactions et les connaissances client.'],
-      ["2024 — Aujourd'hui", 'Ingénieure indépendante', 'DiNi Wigs, KNE HVAC', 'Conception, développement et exploitation des systèmes ci-dessus.'],
+      ["2024 — Aujourd'hui", 'Ingénieure indépendante', 'DiNi Wigs, KNE HVAC', 'Conception, développement et exploitation de DiNiTracker et de la plateforme KNE HVAC.'],
       ['2024', 'Ingénieure de données, contrat', 'OscarSoles', "Connexion de GOAT, Shopify et Poizon dans un seul flux d'inventaire."],
       ['2022 — 2024', 'Analyste technologique', 'Capgemini', 'Infrastructure cloud pour BNY Mellon, flux de données et reporting pour Vanguard, au sein des équipes clients.'],
     ],

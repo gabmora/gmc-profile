@@ -168,6 +168,9 @@ function Main() {
             <h2 className="section-title">{t.workTitle}</h2>
             <div className="projects-stack">
               <article className="project-block">
+                <ProjectText project={t.projects.ai} />
+              </article>
+              <article className="project-block">
                 <ProjectText project={t.projects.dini} />
                 <figure className="project-figure">
                   <img src="/dini-screens/dini-3.png" alt="DiNiTracker customer profile with order and appointment history" width="1194" height="904" />
@@ -183,9 +186,6 @@ function Main() {
                 <div className="project-actions">
                   <a className="demo-button secondary" href="https://knehvac.com" target="_blank" rel="noopener noreferrer"><FaExternalLinkAlt /> {t.projects.hvac.site}</a>
                 </div>
-              </article>
-              <article className="project-block">
-                <ProjectText project={t.projects.ai} />
               </article>
             </div>
           </div>
