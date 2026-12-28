@@ -5,6 +5,7 @@ const content = {
     hero: {
       line: 'I build the software small businesses actually run on.',
       sub: "By day I lead AI at a financial services firm. On the side I build tools for businesses that run on appointments, custom orders and service calls.",
+      typed: ['AI that codes the books', 'Phone agents that book the job', 'Order tracking for custom shops', 'Onboarding without the spreadsheet'],
       cta: 'See the work',
       cv: 'View CV',
     },
@@ -85,6 +86,7 @@ const content = {
     hero: {
       line: 'Je crée les logiciels qui font tourner les petites entreprises.',
       sub: "Le jour, je dirige l'IA dans une société de services financiers. À côté, je crée des outils pour les entreprises qui vivent de rendez-vous, de commandes sur mesure et d'interventions.",
+      typed: ['Une IA qui code la comptabilité', 'Des agents vocaux qui réservent', 'Le suivi des commandes sur mesure', "L'accueil client sans tableur"],
       cta: 'Voir les projets',
       cv: 'Voir le CV',
     },

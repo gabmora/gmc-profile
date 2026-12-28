@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import emailjs from 'emailjs-com';
+import Typed from 'typed.js';
 import {
   FaGithub, FaLinkedin, FaEnvelope, FaMapMarkerAlt, FaImages,
   FaTimes, FaChevronLeft, FaChevronRight, FaExternalLinkAlt
@@ -117,6 +118,22 @@ function ContactForm({ t }) {
   );
 }
 
+const reducedMotion = () => window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches;
+
+// Decorative: the same work is described in the text, so screen readers skip it.
+function TypedLine({ phrases }) {
+  const ref = useRef(null);
+  useEffect(() => {
+    if (reducedMotion()) {
+      ref.current.textContent = phrases[0];
+      return undefined;
+    }
+    const typed = new Typed(ref.current, { strings: phrases, typeSpeed: 55, backSpeed: 30, backDelay: 1800, startDelay: 900, loop: true });
+    return () => typed.destroy();
+  }, [phrases]);
+  return <p className="hero-typed-line" aria-hidden="true"><span ref={ref} /></p>;
+}
+
 function Main() {
   const [language, setLanguage] = useState('en');
   const [scrolled, setScrolled] = useState(false);
@@ -129,6 +146,22 @@ function Main() {
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
+  }, []);
+
+  useEffect(() => {
+    const sections = document.querySelectorAll('.fade-in-section');
+    if (!('IntersectionObserver' in window)) {
+      sections.forEach((s) => s.classList.add('is-visible'));
+      return undefined;
+    }
+    const observer = new IntersectionObserver((entries) => entries.forEach((e) => {
+      if (e.isIntersecting) {
+        e.target.classList.add('is-visible');
+        observer.unobserve(e.target);
+      }
+    }), { rootMargin: '0px 0px -12% 0px' });
+    sections.forEach((s) => observer.observe(s));
+    return () => observer.disconnect();
   }, []);
 
   useEffect(() => { document.documentElement.lang = language; }, [language]);
@@ -155,6 +188,7 @@ function Main() {
               <span className="wm-last">Morales</span>
             </h1>
             <p className="hero-line">{t.hero.line}</p>
+            <TypedLine phrases={t.hero.typed} key={language} />
             <p className="hero-sub">{t.hero.sub}</p>
             <div className="hero-cta">
               <a className="btn-primary" href="#work">{t.hero.cta}</a>
@@ -167,10 +201,10 @@ function Main() {
           <div className="container">
             <h2 className="section-title">{t.workTitle}</h2>
             <div className="projects-stack">
-              <article className="project-block">
+              <article className="project-block fade-in-section">
                 <ProjectText project={t.projects.ai} />
               </article>
-              <article className="project-block">
+              <article className="project-block fade-in-section">
                 <ProjectText project={t.projects.dini} />
                 <figure className="project-figure">
                   <img src="/dini-screens/dini-3.png" alt="DiNiTracker customer profile with order and appointment history" width="1194" height="904" />
@@ -181,7 +215,7 @@ function Main() {
                   <a className="demo-button secondary" href="https://diniwigs.com" target="_blank" rel="noopener noreferrer"><FaExternalLinkAlt /> {t.projects.dini.site}</a>
                 </div>
               </article>
-              <article className="project-block">
+              <article className="project-block fade-in-section">
                 <ProjectText project={t.projects.hvac} />
                 <div className="project-actions">
                   <a className="demo-button secondary" href="https://knehvac.com" target="_blank" rel="noopener noreferrer"><FaExternalLinkAlt /> {t.projects.hvac.site}</a>
@@ -203,7 +237,7 @@ function Main() {
         </section>
 
         <section className="section" id="about">
-          <div className="container about-grid">
+          <div className="container about-grid fade-in-section">
             <div className="about-text">
               <h2 className="section-title">{t.aboutTitle}</h2>
               {t.about.map((p) => <p key={p}>{p}</p>)}
@@ -218,7 +252,7 @@ function Main() {
         </section>
 
         <section className="section" id="background">
-          <div className="container">
+          <div className="container fade-in-section">
             <h2 className="section-title">{t.backgroundTitle}</h2>
             <div className="timeline">
               {t.background.map(([date, role, org, text]) => (
@@ -233,7 +267,7 @@ function Main() {
         </section>
 
         <section className="section" id="contact">
-          <div className="container contact-grid">
+          <div className="container contact-grid fade-in-section">
             <div>
               <h2 className="section-title">{t.contact.title}</h2>
               <p className="contact-intro">{t.contact.intro}</p>
