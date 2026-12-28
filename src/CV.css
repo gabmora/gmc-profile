@@ -336,6 +336,8 @@
   .cv-timeline { gap: 0.9rem; }
   .cv-item { break-inside: auto; }
   .cv-bullets li, .cv-item-meta, .cv-tech { break-inside: avoid; }
+  .cv-tech { break-before: avoid; }
+  .cv-bullets li:last-child { break-before: avoid; }
   .cv-item-body p { margin-bottom: 0.3rem; }
   .cv-timeline, .cv-item, .cv-item-body, .cv-bullets { display: block; }
   .cv-item { margin-bottom: 0.8rem; }
