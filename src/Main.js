@@ -238,7 +238,7 @@ function Main() {
               <h2 className="section-title">{t.contact.title}</h2>
               <p className="contact-intro">{t.contact.intro}</p>
               <p className="contact-item"><FaEnvelope className="contact-icon" /><a href={`mailto:${EMAIL}`}>{EMAIL}</a></p>
-              <p className="contact-item"><FaMapMarkerAlt className="contact-icon" />South Carolina Lowcountry</p>
+              <p className="contact-item"><FaMapMarkerAlt className="contact-icon" />Savannah, GA</p>
             </div>
             <ContactForm t={t.contact} />
           </div>

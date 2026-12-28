@@ -51,7 +51,7 @@ const content = {
     quotesTitle: 'What people say',
     aboutTitle: 'About',
     about: [
-      "I'm Gab, a full-stack engineer living in the South Carolina Lowcountry. I like the unglamorous software: the screen someone at the front desk has open all day.",
+      "I'm Gab, a full-stack engineer based in Savannah, Georgia. I like the unglamorous software: the screen someone at the front desk has open all day.",
       "I started in enterprise consulting at Capgemini, then went independent and learned how much a small business can do with one system that fits the way it already works.",
       "These days I lead AI at a financial services firm and build my own projects on the side. The best part of both is the same: watching a job that ate someone's whole afternoon stop doing that.",
     ],
@@ -131,7 +131,7 @@ const content = {
     quotesTitle: 'Témoignages',
     aboutTitle: 'À propos',
     about: [
-      "Je suis Gab, ingénieure full-stack installée en Caroline du Sud. J'aime les logiciels sans glamour : l'écran que quelqu'un garde ouvert toute la journée à l'accueil.",
+      "Je suis Gab, ingénieure full-stack basée à Savannah, en Géorgie (États-Unis). J'aime les logiciels sans glamour : l'écran que quelqu'un garde ouvert toute la journée à l'accueil.",
       "J'ai commencé dans le conseil chez Capgemini, puis je me suis lancée en indépendante. J'y ai appris tout ce qu'une petite entreprise peut faire avec un système adapté à sa façon de travailler.",
       "Aujourd'hui, je dirige l'IA dans une société de services financiers et je développe mes propres projets à côté. Ce que je préfère dans les deux : voir une tâche qui prenait tout un après-midi cesser de le faire.",
     ],

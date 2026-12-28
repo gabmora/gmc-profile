@@ -31,7 +31,7 @@ function CV() {
                 <a href="https://www.linkedin.com/in/gabriela-morales-19bb21202/" target="_blank" rel="noopener noreferrer">
                     <FaLinkedin /> LinkedIn
                 </a>
-                <span><FaMapMarkerAlt /> South Carolina Lowcountry (ET)</span>
+                <span><FaMapMarkerAlt /> Savannah, GA</span>
                 <a href="https://gmcaballero.com" target="_blank" rel="noopener noreferrer">
                     <FaExternalLinkAlt /> gmcaballero.com
                 </a>
