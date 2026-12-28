@@ -41,7 +41,8 @@ const content = {
         desc: "I'm the AI lead at a financial services firm. I decide what we build, build it, guide the people working on it and train the team to use it. I can't name the company for privacy reasons, but I can tell you about the work.",
         points: [
           ['Statements to books', 'Every month, AI workflows read the statements and activity files for about 1,100 bank, credit card and investment accounts and code the transactions. Math checks and a human review catch mistakes, then one button sends everything to Sage Intacct. What took three people eight full days now takes one person about two.'],
-          ['Internal app', "That button lives in the firm's internal app. I'm its lead developer, and I handle dozens of help tickets a week on my own."],
+          ['Client onboarding', "I redesigned how the firm brings on new clients, then built the pages to match. It used to be emails, calls and an Excel questionnaire that staff retyped. Now one online form starts the process and fills in the internal app, and clients drop their documents in a Box folder that feeds their knowledge base and gets the accounting work started."],
+          ['Internal app', "Both of those live in the firm's internal app. I'm its lead developer, and I handle dozens of help tickets a week on my own."],
           ['Check details', "Small tools pull check information from bank websites when it isn't printed on the statement, which saves hours of looking it up."],
           ['In progress', 'A knowledge base for each client, built from their own documents, and an Amazon Bedrock chatbot that will answer questions from it for clients and staff.'],
         ],
@@ -120,7 +121,8 @@ const content = {
         desc: "Je suis responsable IA dans une société de services financiers. Je décide de ce que nous construisons, je le développe, j'accompagne les personnes qui y travaillent et je forme l'équipe. Je ne peux pas nommer l'entreprise pour des raisons de confidentialité, mais je peux parler du travail.",
         points: [
           ['Des relevés à la comptabilité', "Chaque mois, des workflows IA lisent les relevés et les fichiers d'activité d'environ 1 100 comptes bancaires, cartes de crédit et comptes d'investissement et codent les transactions. Des contrôles de calcul et une relecture humaine repèrent les erreurs, puis un bouton envoie le tout vers Sage Intacct. Ce qui occupait trois personnes pendant huit jours pleins prend maintenant environ deux jours à une seule personne."],
-          ['Application interne', "Ce bouton se trouve dans l'application interne de l'entreprise. J'en suis la développeuse principale, et je traite seule des dizaines de tickets d'assistance par semaine."],
+          ['Accueil des nouveaux clients', "J'ai repensé la façon dont l'entreprise accueille ses nouveaux clients, puis développé les pages correspondantes. Avant, c'étaient des e-mails, des appels et un questionnaire Excel que l'équipe ressaisissait. Aujourd'hui, un seul formulaire en ligne lance le processus et alimente l'application interne, et les clients déposent leurs documents dans un dossier Box qui enrichit leur base de connaissances et permet de démarrer le travail comptable."],
+          ['Application interne', "Tout cela se trouve dans l'application interne de l'entreprise. J'en suis la développeuse principale, et je traite seule des dizaines de tickets d'assistance par semaine."],
           ['Informations de chèques', "De petits outils récupèrent les informations de chèques sur les sites des banques quand elles ne figurent pas sur le relevé, ce qui épargne des heures de recherche."],
           ['En cours', "Une base de connaissances par client, construite à partir de ses propres documents, et un chatbot Amazon Bedrock qui répondra aux questions des clients et de l'équipe."],
         ],

@@ -86,11 +86,12 @@ function CV() {
                                 <p>Lead AI for the firm: set direction, build the systems, guide the people working on them and train staff.</p>
                                 <ul className="cv-bullets">
                                     <li><strong>Transaction coding</strong>: AI workflows that read statements and activity files for about 1,100 bank, credit card and investment accounts each month and code the transactions, with math checks, human review and one-click posting to Sage Intacct; cut the monthly work from three people for eight days to one person for about two</li>
+                                    <li><strong>Client onboarding</strong>: redesigned the onboarding process and built it end to end, replacing emails, calls and a retyped Excel questionnaire with one online form that fills in the internal app, plus a Box folder for client documents that feeds their knowledge base</li>
                                     <li><strong>Internal app</strong>: lead developer of the firm's internal application, and sole support for dozens of help tickets a week</li>
                                     <li><strong>Check data</strong>: tools that pull check details from bank websites when statements leave them out, saving hours of manual lookup</li>
                                     <li><strong>In progress</strong>: per-client knowledge bases built from their documents, feeding an Amazon Bedrock chatbot for clients and staff</li>
                                 </ul>
-                                <div className="cv-tech">Python · OpenAI · Amazon Bedrock · React · Sage Intacct</div>
+                                <div className="cv-tech">Python · OpenAI · Amazon Bedrock · React · Sage Intacct · Box</div>
                             </div>
                         </div>
 
