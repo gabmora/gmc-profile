@@ -1332,3 +1332,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 @media (max-width: 480px) { .gallery-caption { padding: 1rem 0 0; } }
 .hero-line { text-wrap: balance; }
 .nav-controls { margin-left: auto; }
+
+/* Hero motion */
+.wm-first { animation: hero-reveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) 0.05s both; }
+.wm-last { animation: hero-reveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both; }
+.hero-line, .hero-typed-line, .hero-sub { animation: hero-fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.45s both; }
+.hero-typed-line { font-size: clamp(1rem, 1.8vw, 1.25rem); line-height: 1.6rem; min-height: 1.6rem; margin-bottom: 1.25rem; white-space: nowrap; }
+@media (max-width: 400px) { .hero-typed-line { font-size: 0.9rem; } }
+@media (prefers-reduced-motion: reduce) {
+  .wm-first, .wm-last, .hero-line, .hero-typed-line, .hero-sub { animation: none; }
+}
+@media print { .fade-in-section { opacity: 1; transform: none; } }
