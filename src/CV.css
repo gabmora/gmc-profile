@@ -317,3 +317,38 @@
   .cv-bullets li { font-size: 0.85rem; }
   @page { margin: 0.5in; }
 }
+
+/* Keep the printed CV to two pages. */
+@media print {
+  @page { margin: 0.5in 0.6in; }
+  .cv-page { min-height: 0; line-height: 1.4; }
+  .cv-header { padding: 0 0 0.75rem; }
+  .cv-photo { display: none; }
+  .cv-name { font-size: 1.75rem; }
+  .cv-contact-strip { padding: 0; }
+  .cv-contact-strip a, .cv-contact-strip span { padding: 0.35rem 0.7rem; font-size: 0.72rem; }
+  .cv-contact-strip a:first-child { padding-left: 0; }
+  .cv-body { padding: 0; }
+  .cv-section { padding: 0.8rem 0; }
+  .cv-section-title { margin-bottom: 0.5rem; break-after: avoid; }
+  .cv-summary, .cv-item-body p, .cv-bullets li { font-size: 0.8rem; line-height: 1.45; }
+  .cv-skills-grid { gap: 0.5rem 2rem; }
+  .cv-timeline { gap: 0.9rem; }
+  .cv-item { break-inside: auto; }
+  .cv-bullets li, .cv-item-meta, .cv-tech { break-inside: avoid; }
+  .cv-tech { break-before: avoid; }
+  .cv-bullets li:last-child { break-before: avoid; }
+  .cv-item-body p { margin-bottom: 0.3rem; }
+  .cv-timeline, .cv-item, .cv-item-body, .cv-bullets { display: block; }
+  .cv-item { margin-bottom: 0.8rem; }
+  .cv-item-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; break-after: avoid; }
+  .cv-item-org { order: -1; }
+  .cv-item-period { margin-left: auto; order: 5; }
+  .cv-cert-list { grid-template-columns: repeat(3, auto); justify-content: start; gap: 0.5rem 1.5rem; }
+  .cv-bullets { margin: 0.3rem 0; gap: 0.15rem; }
+  .cv-summary { max-width: none; }
+  .cv-skill-tags, .cv-cert { font-size: 0.78rem; line-height: 1.4; }
+  .cv-bullets li { margin-bottom: 0.15rem; }
+  .cv-tech { margin-top: 0.35rem; padding-top: 0.35rem; font-size: 0.7rem; }
+  .cv-footer { display: none; }
+}

@@ -13,30 +13,25 @@ function CV() {
                     <img src="/Untitled design.png" alt="Gabriela Morales" className="cv-photo" />
                     <div>
                         <h1 className="cv-name">Gabriela Morales</h1>
-                        <p className="cv-title">Full-Stack Software Engineer &middot; Founder, Studio Caballero</p>
+                        <p className="cv-title">Full-stack engineer &middot; AI lead</p>
                     </div>
                 </div>
-                <a
-                    href="/gabrielamorales_cv.pdf"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="cv-print-btn"
-                >
-                    Download CV
-                </a>
+                <button type="button" onClick={() => window.print()} className="cv-print-btn">
+                    Save as PDF
+                </button>
             </header>
 
             <div className="cv-contact-strip">
                 <a href="mailto:gabrielamoralescg@gmail.com">
                     <FaEnvelope /> gabrielamoralescg@gmail.com
                 </a>
-                <a href="https://github.com/diniwigs" target="_blank" rel="noopener noreferrer">
-                    <FaGithub /> github.com/diniwigs
+                <a href="https://github.com/gabmora" target="_blank" rel="noopener noreferrer">
+                    <FaGithub /> github.com/gabmora
                 </a>
                 <a href="https://www.linkedin.com/in/gabriela-morales-19bb21202/" target="_blank" rel="noopener noreferrer">
                     <FaLinkedin /> LinkedIn
                 </a>
-                <span><FaMapMarkerAlt /> Hoboken, NJ (EST)</span>
+                <span><FaMapMarkerAlt /> Savannah, GA</span>
                 <a href="https://gmcaballero.com" target="_blank" rel="noopener noreferrer">
                     <FaExternalLinkAlt /> gmcaballero.com
                 </a>
@@ -48,7 +43,7 @@ function CV() {
                 <section className="cv-section">
                     <h2 className="cv-section-title">Summary</h2>
                     <p className="cv-summary">
-                        Full-stack engineer with 4+ years building production systems for enterprise clients. I founded Studio Caballero in 2024 to deliver custom software, AI SaaS products, and data engineering engagements on a fixed-scope basis. Past clients include Capgemini, BNY Mellon, Vanguard, and DiNi Wigs. Systems I've shipped run at 99.5% uptime and have cut client operational time by 70%.
+                        Full-stack engineer who builds the systems small businesses run on, and leads AI full-time at a financial services firm. I have designed, shipped and maintained production software for manufacturing, field service and retail, after starting in enterprise consulting at Capgemini.
                     </p>
                 </section>
 
@@ -66,11 +61,11 @@ function CV() {
                         </div>
                         <div className="cv-skill-group">
                             <div className="cv-skill-label">Data &amp; Cloud</div>
-                            <div className="cv-skill-tags">SQL Server · MySQL · Supabase · AWS · Azure · Railway</div>
+                            <div className="cv-skill-tags">SQL Server · MySQL · Postgres / Supabase · AWS · Azure · Railway</div>
                         </div>
                         <div className="cv-skill-group">
                             <div className="cv-skill-label">Integrations</div>
-                            <div className="cv-skill-tags">OpenAI GPT-4 · VAPI Voice AI · Stripe · Twilio · QuickBooks · Shopify · Clover</div>
+                            <div className="cv-skill-tags">OpenAI · Amazon Bedrock · VAPI Voice AI · Sage Intacct · Stripe · Clover · Shopify</div>
                         </div>
                     </div>
                 </section>
@@ -82,41 +77,72 @@ function CV() {
 
                         <div className="cv-item">
                             <div className="cv-item-meta">
-                                <div className="cv-item-period">Nov 2024 — Present</div>
-                                <div className="cv-item-org">Studio Caballero</div>
-                                <div className="cv-item-role">Founder &amp; Principal Engineer</div>
-                                <div className="cv-item-location">Hoboken, NJ</div>
+                                <div className="cv-item-period">2026 — Present</div>
+                                <div className="cv-item-org">Financial services firm</div>
+                                <div className="cv-item-role">AI Lead</div>
+                                <div className="cv-item-location">Name withheld for privacy</div>
                             </div>
                             <div className="cv-item-body">
-                                <p>Independent software studio delivering fixed-scope enterprise builds and AI SaaS products. I own the full engagement: architecture, development, deployment, and handoff.</p>
+                                <p>Lead AI for the firm: set direction, build the systems, guide the people working on them and train staff.</p>
                                 <ul className="cv-bullets">
-                                    <li>
-                                        <strong>DiNi Wigs</strong> — architected and shipped a full enterprise work order and payment platform serving US and Israeli office locations. 53 React components, 77 REST endpoints, PCI-compliant Clover integration with 8 payment terminals across 3 locations, card-on-file tokenization, SMS-to-payment links, QuickBooks and Google Drive sync. Multi-cloud infrastructure at 99.5% uptime. Operational processing time cut 70%.
-                                    </li>
-                                    <li>
-                                        <strong>OscarSoles LLC</strong> — built API integrations connecting GOAT, Shopify, and Poizon into a unified MySQL pipeline with automated SKU tracking, real-time inventory sync, and custom SDKs for each external platform.
-                                    </li>
+                                    <li><strong>Transaction coding</strong>: AI workflows that read statements and activity files for about 1,100 bank, credit card and investment accounts each month and code the transactions, with math checks, human review and one-click posting to Sage Intacct; cut the monthly work from three people for eight days to one person for about two</li>
+                                    <li><strong>Client onboarding</strong>: redesigned the onboarding process and built it end to end, replacing emails, calls and a retyped Excel questionnaire with one online form that fills in the internal app, plus a Box folder for client documents that feeds their knowledge base</li>
+                                    <li><strong>Internal app</strong>: lead developer of the firm's internal application, and sole support for dozens of help tickets a week</li>
+                                    <li><strong>Check data</strong>: tools that pull check details from bank websites when statements leave them out, saving hours of manual lookup</li>
+                                    <li><strong>In progress</strong>: per-client knowledge bases built from their documents, feeding an Amazon Bedrock chatbot for clients and staff</li>
                                 </ul>
-                                <div className="cv-tech">React · Node.js · C# · ASP.NET · SQL Server · MySQL · Azure · AWS · Python · Shopify API · QuickBooks API · Clover API</div>
+                                <div className="cv-tech">Python · OpenAI · Amazon Bedrock · React · Sage Intacct · Box</div>
                             </div>
                         </div>
 
                         <div className="cv-item">
                             <div className="cv-item-meta">
-                                <div className="cv-item-period">2025 — Present</div>
-                                <div className="cv-item-org">HVAC AI Platform</div>
-                                <div className="cv-item-role">Architect &amp; Engineer</div>
-                                <div className="cv-item-location">Studio Caballero</div>
+                                <div className="cv-item-period">Nov 2024 — Present</div>
+                                <div className="cv-item-org">DiNi Wigs</div>
+                                <div className="cv-item-role">Independent Engineer</div>
+                                <div className="cv-item-location">Remote</div>
                             </div>
                             <div className="cv-item-body">
-                                <p>Multi-tenant SaaS platform for HVAC service companies — full field-service CRM with three purpose-built AI agents, a React 19 web dashboard, and an Expo React Native mobile app for field technicians.</p>
+                                <p>Designed and built DiNiTracker, the system that runs a wig maker with three locations in the US and Israel, replacing a legacy ASP.NET application.</p>
                                 <ul className="cv-bullets">
-                                    <li><strong>Dispatcher Agent</strong> — VAPI voice AI handles 24/7 inbound customer calls: caller recognition, customer context injection, real-time job scheduling, and emergency escalation to on-call technicians. Replaces a full-time dispatcher role.</li>
-                                    <li><strong>Copilot Agent</strong> — GPT-4 Vision assistant on the mobile app. Technicians photograph equipment and receive instant fault diagnosis, troubleshooting steps, and manual lookups in the field.</li>
-                                    <li><strong>Reactivator Agent</strong> — Automated re-engagement: segments dormant customers, generates personalized SMS and email campaigns via Twilio, tracks revenue per campaign in Stripe.</li>
-                                    <li><strong>Dispatch &amp; CRM</strong> — Technician GPS tracking, smart proximity-based routing (Haversine), full customer/property/job history, quote builder with Stripe payments.</li>
+                                    <li><strong>Production</strong>: work orders tracked by room, task, worker and due date, from consultation to pickup</li>
+                                    <li><strong>Payments</strong>: Clover terminals, tokenized cards on file, and pay-by-text invoice links</li>
+                                    <li><strong>Customers and inventory</strong>: profiles, order history, appointment calendars, messaging and multi-location inventory</li>
+                                    <li><strong>Operations</strong>: database performance tuning, incident recovery, and separate development, staging and production environments</li>
                                 </ul>
-                                <div className="cv-tech">React 19 · TypeScript · React Native · Expo · Node.js · Express 5 · Supabase · OpenAI GPT-4 · VAPI Voice AI · Stripe · Twilio · Railway</div>
+                                <div className="cv-tech">React · Node.js · Express · SQL Server · Azure · Cloudflare · Railway · Clover API</div>
+                            </div>
+                        </div>
+
+                        <div className="cv-item">
+                            <div className="cv-item-meta">
+                                <div className="cv-item-period">2026 — Present</div>
+                                <div className="cv-item-org">KNE HVAC</div>
+                                <div className="cv-item-role">Independent Engineer</div>
+                                <div className="cv-item-location">Bluffton, SC</div>
+                            </div>
+                            <div className="cv-item-body">
+                                <p>Built an AI voice agent and CRM for a working heating and cooling company.</p>
+                                <ul className="cv-bullets">
+                                    <li><strong>Voice agent</strong>: answers the business line, recognizes returning customers, checks availability, books visits and transfers emergencies</li>
+                                    <li><strong>CRM</strong>: customers, properties, equipment history, jobs, maintenance reports, and technician suggestions by distance and availability</li>
+                                    <li><strong>Quote to paid</strong>: online quote acceptance and Stripe invoices that update the job when paid</li>
+                                    <li><strong>In progress</strong>: technician mobile app with AI photo diagnosis</li>
+                                </ul>
+                                <div className="cv-tech">React · TypeScript · Node.js · Express · Supabase · VAPI · OpenAI · Stripe · Expo</div>
+                            </div>
+                        </div>
+
+                        <div className="cv-item">
+                            <div className="cv-item-meta">
+                                <div className="cv-item-period">May 2024 — Nov 2024</div>
+                                <div className="cv-item-org">OscarSoles LLC</div>
+                                <div className="cv-item-role">Data Engineer, Contract</div>
+                                <div className="cv-item-location">Remote</div>
+                            </div>
+                            <div className="cv-item-body">
+                                <p>Connected GOAT, Shopify and Poizon into one MySQL pipeline with automated SKU tracking and inventory sync.</p>
+                                <div className="cv-tech">Python · MySQL · Shopify API</div>
                             </div>
                         </div>
 
@@ -172,11 +198,7 @@ function CV() {
                         </div>
                         <div className="cv-cert">
                             <span className="cv-cert-badge">DAML</span>
-                            Fundamentals — Digital Asset Modeling Language (distributed ledger smart contracts)
-                        </div>
-                        <div className="cv-cert">
-                            <span className="cv-cert-badge">NNA</span>
-                            Certified Notary Signing Agent
+                            Daml Fundamentals
                         </div>
                     </div>
                 </section>
@@ -184,7 +206,7 @@ function CV() {
             </div>
 
             <footer className="cv-footer">
-                <a href="/" className="cv-back">&#8592; Studio Caballero</a>
+                <a href="/" className="cv-back">&#8592; Home</a>
                 <span className="cv-footer-name">Gabriela Morales &middot; gmcaballero.com &middot; 2026</span>
             </footer>
 
